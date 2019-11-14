@@ -1,7 +1,3 @@
-I worked out a script to process extent data on Indonesian ancestor statues obtained from the Museum of Volkenkunde collection. Below I'll go in depth on how I worked that out.
-
-Check out the result and instructions on how to use it in [this repository](https://github.com/lennartdeknikker/extent-preprocessor).
-
 To start off, I needed to obtain the necessary extent data. After experimenting on some SPARQL queries, I came up with the following one:
 ```
 PREFIX dc: <http://purl.org/dc/elements/1.1/>
